@@ -22,5 +22,17 @@ column name     | data type | details
 `name `           | string    | not null, indexed, unique
 `business_id`     | integer   | not null, indexed
 
+## `reviews`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`rating `         | float     | not null
+`body   `         | text      | not null
+`business_id`     | integer   | not null, indexed
+`user_id`         | integer   | not null, indexed
+
+
+
+
 
 
