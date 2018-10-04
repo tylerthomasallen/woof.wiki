@@ -33,7 +33,15 @@ column name     | data type | details
 `business_id`     | integer   | not null, indexed
 `user_id`         | integer   | not null, indexed
 
-
+## `users`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`first-name  `    | string    | not null
+`last-name `      | string    | not null
+`email`           | string    | not null, indexed
+`password-digest` | integer   | not null, indexed
+`friend_id`       | integer   | not null, indexed
 
 
 
