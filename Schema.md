@@ -7,6 +7,10 @@ column name     | data type | details
 `website`         | string    | not null, indexed, unique
 `more-business-info`| jsonb    | not null
 
+* has_one address
+* has_many categories
+* has_many reviews
+
 ## `addresses`
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -17,12 +21,17 @@ column name     | data type | details
 `user_id`         | integer   | not null, indexed
 `business_id`     | integer   | not null, indexed
 
+* belongs_to business
+* belongs_to user
+
 ## `categories`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name `           | string    | not null, indexed, unique
 `business_id`     | integer   | not null, indexed
+
+* belongs_to business
 
 ## `reviews`
 column name     | data type | details
@@ -33,6 +42,9 @@ column name     | data type | details
 `business_id`     | integer   | not null, indexed
 `user_id`         | integer   | not null, indexed
 
+* belongs_to business
+* belongs_to user
+
 ## `users`
 column name     | data type | details
 ----------------|-----------|-----------------------
@@ -42,6 +54,12 @@ column name     | data type | details
 `email`           | string    | not null, indexed
 `password-digest` | integer   | not null, indexed
 `friend_id`       | integer   | not null, indexed
+
+* belongs_to friend
+* has_many friends
+* has_many reviews
+* has_one address
+
 
 
 
