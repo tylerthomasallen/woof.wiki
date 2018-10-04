@@ -11,9 +11,11 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`full-address  `  | string    | not null, indexed, unique
+`full-address  `  | string    | indexed, unique
 `zip-code`        | string    | not null, indexed
-`city`            | string    | not null, indexed
+`city`            | string    | indexed
+`user_id`         | integer   | not null, indexed
+`business_id`     | integer   | not null, indexed
 
 ## `categories`
 column name     | data type | details
