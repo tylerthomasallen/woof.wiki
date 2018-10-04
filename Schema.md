@@ -11,6 +11,7 @@ column name     | data type | details
 * has_many categories
 * has_many reviews
 * has_many liked_reviews through reviews
+* has_many photos
 
 ## `addresses`
 column name     | data type | details
@@ -62,6 +63,7 @@ column name     | data type | details
 * has_many reviews
 * has_one address
 * has_many liked_reviews
+* has_many photos
 
 ## `likes`
 column name     | data type | details
@@ -75,6 +77,17 @@ column name     | data type | details
 
 * belongs_to user
 * belongs_to review
+
+## `photos`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`url`             | string    | not null, indexed
+`user_id`         | integer   | not null, indexed
+`business_id`     | integer   | not null, indexed
+
+* belongs_to user
+* belongs_to business
 
 
 
