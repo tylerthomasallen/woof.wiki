@@ -2,4 +2,4 @@
 
 [Live](http://www.google.com])
 
-* [Schema] (schema)
+* [Schema](schema)
