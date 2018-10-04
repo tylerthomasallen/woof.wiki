@@ -10,6 +10,7 @@ column name     | data type | details
 * has_one address
 * has_many categories
 * has_many reviews
+* has_many liked_reviews through reviews
 
 ## `addresses`
 column name     | data type | details
@@ -44,6 +45,7 @@ column name     | data type | details
 
 * belongs_to business
 * belongs_to user
+* has_many likes
 
 ## `users`
 column name     | data type | details
@@ -59,6 +61,20 @@ column name     | data type | details
 * has_many friends
 * has_many reviews
 * has_one address
+* has_many liked_reviews
+
+## `likes`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`useful `         | integer   | not null, default 0
+`funny      `     | integer   | not null, default 0
+`cool      `      | integer   | not null, default 0
+`user_id`         | integer   | not null, indexed
+'review_id'       | integer   | not null, indexed
+
+* belongs_to user
+* belongs_to review
 
 
 
