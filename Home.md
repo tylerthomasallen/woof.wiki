@@ -1,3 +1,3 @@
 ## Welcome to the Woof wiki! 
 
-[Live][http://www.google.com]
+[Live](http://www.google.com])
