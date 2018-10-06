@@ -61,9 +61,9 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`useful `         | integer   | not null, default 0
-`funny      `     | integer   | not null, default 0
-`cool      `      | integer   | not null, default 0
+`useful `         | boolean   | not null, default false
+`funny      `     | boolean   | not null, default false
+`cool      `      | boolean   | not null, default false
 `user_id`         | integer   | not null, indexed
 `review_id`      | integer   | not null, indexed
 
