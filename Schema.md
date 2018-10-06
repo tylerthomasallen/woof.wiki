@@ -65,7 +65,7 @@ column name     | data type | details
 `funny      `     | integer   | not null, default 0
 `cool      `      | integer   | not null, default 0
 `user_id`         | integer   | not null, indexed
-'review_id'       | integer   | not null, indexed
+`review_id`      | integer   | not null, indexed
 
 * belongs_to user
 * belongs_to review
