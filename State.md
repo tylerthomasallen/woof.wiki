@@ -4,30 +4,64 @@
     businesses: {
       1: {
         id: 1,
-        name: "bluebirds like blueberries",
+        name: "business name",
         phone-number: '831-917-8179',
         website: 'google.com',
         more-business-info: { 'delivery': false, 'takeout': true }
-        address: { full-adress: '2713 Folsom St.', zipcode: 94110 }
-        categories: [ 'mexican', 'bar']
-        reviews: [ { id: 
-
       }
     },
+   
+    addresses: {
+      10: {
+        id: 10,
+        street-address: "2713 Folsom St",
+        zip-code: '94110',
+        city: 'San Francisco',
+        business-id: 1
+      }
+    },
+
+    categories: {
+      5: {
+        id: 5,
+        name: "mexican",
+        business-id: 1
+      }
+
+      6: {
+        id: 5,
+        name: "italian",
+        business-id: 1
+      }
+
+    },
+
+    reviews: {
+      21: {
+        id: 21,
+        rating: 4.5,
+        body: 'this place was great',
+        business-id: 1
+        user-id: 12
+
+      22: {
+        id: 22,
+        rating: 3.7,
+        body: 'this place was okay',
+        business-id: 1
+        user-id: 11
+      }
+
+    },
     
-     users: {
+    users: {
       11: {
         id: 11,
-        email: "tyler@email.com",
-        authoredChirpIds: [1, 3],
-        likedChirpIds: [1],
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        likedChirpIds: [1, 3],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        first-name: 'tyler',
+        last-name: 'allen',
+        email: 'tyler@email.com',
+        zip-code: '94110'
+     
       }
     }
   },
@@ -36,14 +70,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    reviewForm: ["Review body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 11 }
 }
-
-
-
-
-
-
 ```
