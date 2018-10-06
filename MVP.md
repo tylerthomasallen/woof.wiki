@@ -35,7 +35,3 @@ Woof, a Yelp clone, is a web application that allows users to find and review bu
 
 * Logged in users have a profile page where they can create, upload and edit their information
 * Logged in users can browse their information, see all reviews, and saved businesses
-
-## 9. Friends (10/21/18)
-
-* Logged in users can add friends and see a list of all their friends
