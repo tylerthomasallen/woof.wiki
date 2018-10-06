@@ -1,6 +1,7 @@
 ## Welcome to the Woof wiki! 
 
-[Live](http://www.google.com])
+[Woof Live](http://www.google.com])
 
+* [MVP List](mvp)
 * [Schema](schema)
 * [State](state)
