@@ -53,12 +53,9 @@ column name     | data type | details
 `last-name `      | string    | not null
 `email`           | string    | not null, indexed
 `password-digest` | integer   | not null, indexed
-`friend_id`       | integer   | not null, indexed
 `zip-code`        | string    | not null431
 
-* belongs_to friend
 * has_many reviews
-* has_many friends
 
 ## `likes`
 column name     | data type | details
