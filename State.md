@@ -54,6 +54,17 @@
       }
 
     },
+
+    likes: {
+      44: {
+        id: 44,
+        useful: false,
+        funny: false,
+        cool: true,
+        user-id: 11,
+        review_id: 21
+      }
+    }
     
     users: {
       11: {
