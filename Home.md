@@ -2,6 +2,6 @@
 
 [Woof Live](http://www.google.com])
 
-* [MVP List](MVP List)
+* [MVP List](mvp list)
 * [Schema](schema)
 * [State](state)
