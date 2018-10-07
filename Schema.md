@@ -16,8 +16,10 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`street_address  `  | string    | not null, indexed, unique
+`address_line_one  `  | string    | not null, indexed, unique
+`address_line_two  `  | string    | not null, indexed, unique
 `zip_code`        | string    | not null, indexed
+`state`        | string    | not null, indexed
 `city`            | string    | not null, indexed
 `business_id`     | integer   | not null, indexed
 
