@@ -14,6 +14,8 @@ The following routes, defined in App, will render components between NavBar and 
   * `Splash`
 * `/login`
   * `SessionForm`
+* `/signup`
+  * `SessionForm`
 * `/biz`
   * `HeaderContainer`
     * `HeaderIndex`
@@ -25,6 +27,25 @@ The following routes, defined in App, will render components between NavBar and 
     * `ReviewsIndex`
       * `ReviewerInfo`
       * `ReviewContent`
+* `/search`
+  * `SearchFiltersContainer`
+    * `SearchFiltersIndex`
+  * `BizContainer`
+    * `BizIndex`
+      * `BizIndexItems`
+  * `Map`
+* `/writeareview`
+  * `ReviewsContainer`
+    * `ReviewIndex`
+* `/profile`
+  * `ProfileContainer`
+    * `ProfileIndex`
+      * `ProfileInfo`
+      * `ProfileEditInfo`
+      * `ProfileSideBar`
+      * `ProfileNewsFeed`
+  
+
 
 
 
