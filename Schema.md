@@ -58,6 +58,7 @@ column name     | data type | details
 `last_name `      | string    | not null
 `email`           | string    | not null, indexed
 `password_digest` | integer   | not null, indexed
+`session_token`   | integer   | not null, indexed
 
 * has_many reviews
 * has_one address as addressable
