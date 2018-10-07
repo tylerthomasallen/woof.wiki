@@ -7,7 +7,7 @@ column name     | data type | details
 `website`         | string    | not null, indexed, unique
 `more_business_info`| jsonb    | not null
 
-* has_one address through addressable
+* has_one address as addressable
 * has_many categories
 * has_many reviews
 * has_many liked_reviews
@@ -24,6 +24,8 @@ column name     | data type | details
 `business_id`     | integer   | not null, indexed
 `addressable_id`  | integer  | not null, indexed
 `addressable_type` | string | not null, indexed
+
+* belongs_to addressable, polymorhpic: true
 
 
 ## `categories`
@@ -58,7 +60,7 @@ column name     | data type | details
 `password_digest` | integer   | not null, indexed
 
 * has_many reviews
-* has_one address through addressable
+* has_one address as addressable
 
 ## `likes`
 column name     | data type | details
