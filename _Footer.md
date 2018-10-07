@@ -18,17 +18,13 @@ The following routes, defined in App, will render components between NavBar and 
   * `HeaderContainer`
     * `HeaderIndex`
       * `HeaderBizInfo`
-        * `HeaderBizInfo-title`
-        * `HeaderBizInfo-reviews`
-        * `HeaderBizInfo-categories`
       * `HeaderInteractiveBar`
-        * `HeaderInteractiveBar-add-review`
-        * `HeaderInteractiveBar-photo-share-save`
   * `map`
   * `photos`
   * `ReviewsContainer`
-    * `ReviewerInfo`
-    * `ReviewContent`
+    * `ReviewsIndex`
+      * `ReviewerInfo`
+      * `ReviewContent`
 
 
 
