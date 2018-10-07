@@ -7,7 +7,7 @@ column name     | data type | details
 `website`         | string    | not null, indexed, unique
 `more_business_info`| jsonb    | not null
 
-* has_one address
+* has_one address through addressable
 * has_many categories
 * has_many reviews
 * has_many liked_reviews
@@ -22,12 +22,9 @@ column name     | data type | details
 `state`        | string    | not null, indexed
 `city`            | string    | not null, indexed
 `business_id`     | integer   | not null, indexed
-
-`addressable_id` | integer  | not null, indexed
+`addressable_id`  | integer  | not null, indexed
 `addressable_type` | string | not null, indexed
-look into Rails polymorphism
 
-* belongs_to business
 
 ## `categories`
 column name     | data type | details
@@ -59,9 +56,9 @@ column name     | data type | details
 `last_name `      | string    | not null
 `email`           | string    | not null, indexed
 `password_digest` | integer   | not null, indexed
-`zip_code`        | string    | not null431
 
 * has_many reviews
+* has_one address through addressable
 
 ## `likes`
 column name     | data type | details
