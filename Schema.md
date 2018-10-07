@@ -23,6 +23,9 @@ column name     | data type | details
 `city`            | string    | not null, indexed
 `business_id`     | integer   | not null, indexed
 
+`addressable_id` | integer  | not null, indexed
+`addressable_type` | string | not null, indexed
+
 * belongs_to business
 
 ## `categories`
