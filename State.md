@@ -5,19 +5,21 @@
       1: {
         id: 1,
         name: "business name",
-        phone-number: '831-917-8179',
+        phone_number: '831-917-8179',
         website: 'google.com',
-        more-business-info: { 'delivery': false, 'takeout': true }
+        more_business_info: { 'delivery': false, 'takeout': true }
       }
     },
    
     addresses: {
       10: {
         id: 10,
-        street-address: "2713 Folsom St",
-        zip-code: '94110',
+        address_line_one: "2713 Folsom St",
+        address_line_two: '',
+        zip_code: '94110'
         city: 'San Francisco',
-        business-id: 1
+        addressable_id: 1,
+        addressable_type: 'Business'
       }
     },
 
