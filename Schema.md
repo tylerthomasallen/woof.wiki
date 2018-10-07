@@ -25,6 +25,7 @@ column name     | data type | details
 
 `addressable_id` | integer  | not null, indexed
 `addressable_type` | string | not null, indexed
+look into Rails polymorphism
 
 * belongs_to business
 
