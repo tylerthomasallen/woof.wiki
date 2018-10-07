@@ -3,9 +3,9 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name  `          | string    | not null, indexed
-`phone-number`    | string    | not null, indexed, unique
+`phone_number`    | string    | not null, indexed, unique
 `website`         | string    | not null, indexed, unique
-`more-business-info`| jsonb    | not null
+`more_business_info`| jsonb    | not null
 
 * has_one address
 * has_many categories
@@ -16,8 +16,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`street-address  `  | string    | not null, indexed, unique
-`zip-code`        | string    | not null, indexed
+`street_address  `  | string    | not null, indexed, unique
+`zip_code`        | string    | not null, indexed
 `city`            | string    | not null, indexed
 `business_id`     | integer   | not null, indexed
 
@@ -49,11 +49,11 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`first-name  `    | string    | not null
-`last-name `      | string    | not null
+`first_name  `    | string    | not null
+`last_name `      | string    | not null
 `email`           | string    | not null, indexed
-`password-digest` | integer   | not null, indexed
-`zip-code`        | string    | not null431
+`password_digest` | integer   | not null, indexed
+`zip_code`        | string    | not null431
 
 * has_many reviews
 
