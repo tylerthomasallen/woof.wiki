@@ -30,5 +30,3 @@ Woof, a Yelp clone, is a web application that allows users to find and review bu
 * Google Map on each business and business search page, showing locations of all featured businesses via the Google Maps API
 
 ## 7. Production README (10/18/18) (1 day)
-
-* Users can interact with reviews by marking them useful, funny or cool
