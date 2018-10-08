@@ -9,8 +9,8 @@
   * `POST /api/users` - sign up
   * `GET /api/users` - returns the user information for profile page
 ### `session`
-  * `POST /api/session - login`
-  * `DELETE /api/session - logout`
+  * `POST /api/session` - login
+  * `DELETE /api/session` - logout
 ### `businesses`
   * `GET /api/biz` - returns relevant businesses
   * `GET /api/biz/:id` - returns business
