@@ -84,7 +84,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    reviewForm: ["Review body cannot be blank"],
+    reviewForm: ["Review body cannot be blank"]
   },
   session: { currentUserId: 11 }
 }
