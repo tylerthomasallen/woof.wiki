@@ -21,8 +21,7 @@ column name     | data type | details
 `zip_code`        | string    | not null, indexed
 `state`        | string    | not null, indexed
 `city`            | string    | not null, indexed
-`business_id`     | integer   | not null, indexed
-`addressable_id`  | integer  | not null, indexed
+`addressable_id`  | integer  | not null, indexed, foreign key
 `addressable_type` | string | not null, indexed
 
 * belongs_to addressable, polymorhpic: true
@@ -33,7 +32,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name `           | string    | not null, indexed, unique
-`business_id`     | integer   | not null, indexed
+`business_id`     | integer   | not null, indexed, foreign key 
 
 * belongs_to business
 
@@ -43,8 +42,8 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `rating `         | float     | not null, constraint [1-5]
 `body   `         | text      | not null
-`business_id`     | integer   | not null, indexed
-`user_id`         | integer   | not null, indexed
+`business_id`     | integer   | not null, indexed, foreign key
+`user_id`         | integer   | not null, indexed, foreign key
 
 * belongs_to business
 * belongs_to user
@@ -70,8 +69,8 @@ column name     | data type | details
 `useful `         | boolean   | not null, default false
 `funny      `     | boolean   | not null, default false
 `cool      `      | boolean   | not null, default false
-`user_id`         | integer   | not null, indexed
-`review_id`      | integer   | not null, indexed
+`user_id`         | integer   | not null, indexed, foreign key
+`review_id`      | integer   | not null, indexed, foreign key
 
 * belongs_to user
 * belongs_to review
