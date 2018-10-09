@@ -56,8 +56,8 @@ column name     | data type | details
 `first_name  `    | string    | not null
 `last_name `      | string    | not null
 `email`           | string    | not null, indexed
-`password_digest` | integer   | not null, indexed
-`session_token`   | integer   | not null, indexed
+`password_digest` | string   | not null, indexed, unique true
+`session_token`   | string   | not null, indexed, unique true
 
 * has_many reviews (review_id from reviews table)
 * has_one address as addressable (addressable_id from addressable table)
