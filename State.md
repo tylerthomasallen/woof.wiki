@@ -73,9 +73,7 @@
         id: 11,
         firstName: 'tyler',
         lastName: 'allen',
-        email: 'tyler@email.com',
-        zipCode: '94110'
-     
+        email: 'tyler@email.com'
       }
     }
 
