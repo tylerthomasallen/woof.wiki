@@ -24,7 +24,7 @@ column name     | data type | details
 `addressable_id`  | integer  | not null, indexed, foreign key
 `addressable_type` | string | not null, indexed
 
-* belongs_to addressable, polymorhpic: true (addressable_id)
+* (addressable_id) belongs_to addressable, polymorhpic: true (dog table, user table)
 
 
 ## `types`
@@ -34,7 +34,7 @@ column name     | data type | details
 `name `           | string    | not null, indexed, unique
 `dog_id`     | integer   | not null, indexed, foreign key 
 
-* belongs_to dog (dog_id)
+* (dog_id) belongs_to dog (dog table)
 
 ## `reviews`
 column name     | data type | details
@@ -45,8 +45,8 @@ column name     | data type | details
 `dog_id`     | integer   | not null, indexed, foreign key
 `user_id`         | integer   | not null, indexed, foreign key
 
-* belongs_to dog (dog_id)
-* belongs_to user (user_id)
+* (dog_id) belongs_to dog (dog table)
+* (user_id) belongs_to user (user table)
 * has_many likes (review_id from likes table)
 
 ## `users`
@@ -72,8 +72,8 @@ column name     | data type | details
 `user_id`         | integer   | not null, indexed, foreign key
 `review_id`      | integer   | not null, indexed, foreign key
 
-* belongs_to user (user_id)
-* belongs_to review (review_id)
+* (user_id) belongs_to user (users table)
+* (review_id) belongs_to review (reviews table)
 
 ## `saves`
 column name     | data type | details
@@ -82,5 +82,5 @@ column name     | data type | details
 `dog_id `         | integer   | not null, indexed, foreign key 
 `user_id     `    | integer   | not null, indexed, foreign key
 
-* belongs_to dog (dog_id)
-* belongs_to user (user_id)
+* (dog_id) belongs_to dog (dogs table)
+* (user_id) belongs_to user (users table)
