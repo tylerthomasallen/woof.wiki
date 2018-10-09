@@ -11,9 +11,9 @@
 ### `session`
   * `POST /api/session` - login
   * `DELETE /api/session` - logout
-### `businesses`
-  * `GET /api/dog` - returns relevant businesses
-  * `GET /api/dog/:id` - returns business
+### `dogs`
+  * `GET /api/dog` - returns relevant dogs
+  * `GET /api/dog/:id` - returns specific dog
 ### `reviews`
   * `GET /api/reviews` - returns relevant reviews
   * `GET /api/reviews/:id` - returns review
