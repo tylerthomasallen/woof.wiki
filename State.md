@@ -1,13 +1,13 @@
 ```js
 {
   entities: {
-    businesses: {
+    dogs: {
       1: {
         id: 1,
-        name: "business name",
-        phonenNumber: '831-917-8179',
-        website: 'google.com',
-        moreBusinessInfo: { 'delivery': false, 'takeout': true }
+        name: "yellow lab",
+        hypoallegenic: false,
+        sheds: true,
+        goodWithKids: true
       }
     },
    
@@ -19,21 +19,21 @@
         zipCode: '94110'
         city: 'San Francisco',
         addressableId: 1,
-        addressableType: 'Business'
+        addressableType: 'Dog'
       }
     },
 
-    categories: {
+    types: {
       5: {
         id: 5,
-        name: "mexican",
-        businessId: 1
+        name: "sporting",
+        dogId: 1
       }
 
       6: {
         id: 5,
-        name: "italian",
-        businessId: 1
+        name: "labrador",
+        dogId: 1
       }
 
     },
@@ -42,15 +42,15 @@
       21: {
         id: 21,
         rating: 4.5,
-        body: 'this place was great',
-        businessId: 1
+        body: 'this dog is great',
+        dogId: 1
         userId: 12
       },
 
       22: {
         id: 22,
         rating: 3.7,
-        body: 'this place was okay',
+        body: 'this dog was okay',
         businessId: 1
         userId: 11
       }
@@ -76,6 +76,14 @@
         email: 'tyler@email.com',
         zipCode: '94110'
      
+      }
+    }
+
+    saves: {
+      62: {
+        id: 62,
+        userId: 11,
+        dogId: 1
       }
     }
   },
