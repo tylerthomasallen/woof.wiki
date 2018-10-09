@@ -16,10 +16,10 @@ The following routes, defined in App, will render components between NavBar and 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/biz`
+* `/dog/:dogId`
   * `HeaderContainer`
     * `HeaderIndex`
-      * `HeaderBizInfo`
+      * `HeaderDogInfo`
       * `HeaderInteractiveBar`
   * `MapIndex`
   * `PhotosIndex`
@@ -27,23 +27,16 @@ The following routes, defined in App, will render components between NavBar and 
     * `ReviewsIndex`
       * `ReviewerInfo`
       * `ReviewContent`
-* `/search`
+* `/search/:dogInput/:locationInput`
   * `SearchFiltersContainer`
     * `SearchFiltersIndex`
-  * `BizContainer`
-    * `BizIndex`
-      * `BizIndexItems`
+  * `DogContainer`
+    * `DogIndex`
+      * `DogIndexItems`
   * `MapIndex`
 * `/writeareview`
   * `ReviewsContainer`
     * `ReviewIndex`
-* `/profile`
-  * `ProfileContainer`
-    * `ProfileIndex`
-      * `ProfileInfo`
-      * `ProfileEditInfo`
-      * `ProfileSideBar`
-      * `ProfileNewsFeed`
   
 
 
