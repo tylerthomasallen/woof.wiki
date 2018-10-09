@@ -1,16 +1,15 @@
-## `businesses`
+## `dogs`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name  `          | string    | not null, indexed
-`phone_number`    | string    | not null, indexed, unique
 `website`         | string    | not null, indexed, unique
-`more_business_info`| jsonb    | not null
+`more_dog_info`| jsonb    | not null
 
-* has_one address as addressable
-* has_many categories
-* has_many reviews
-* has_many liked_reviews
+* has_one address as addressable (addressable_id from addresses table)
+* has_one type (dog_id from types)
+* has_many reviews (dog_id from reviews table)
+* has_many saves (dog_id from saves table)
 
 ## `addresses`
 column name     | data type | details
@@ -24,17 +23,17 @@ column name     | data type | details
 `addressable_id`  | integer  | not null, indexed, foreign key
 `addressable_type` | string | not null, indexed
 
-* belongs_to addressable, polymorhpic: true
+* belongs_to addressable, polymorhpic: true (addressable_id)
 
 
-## `categories`
+## `types`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `name `           | string    | not null, indexed, unique
-`business_id`     | integer   | not null, indexed, foreign key 
+`dog_id`     | integer   | not null, indexed, foreign key 
 
-* belongs_to business
+* belongs_to dog (dog_id)
 
 ## `reviews`
 column name     | data type | details
@@ -42,12 +41,12 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `rating `         | float     | not null, constraint [1-5]
 `body   `         | text      | not null
-`business_id`     | integer   | not null, indexed, foreign key
+`dog_id`     | integer   | not null, indexed, foreign key
 `user_id`         | integer   | not null, indexed, foreign key
 
-* belongs_to business
-* belongs_to user
-* has_many likes
+* belongs_to dog (dog_id)
+* belongs_to user (user_id)
+* has_many likes (review_id from likes table)
 
 ## `users`
 column name     | data type | details
@@ -59,8 +58,8 @@ column name     | data type | details
 `password_digest` | integer   | not null, indexed
 `session_token`   | integer   | not null, indexed
 
-* has_many reviews
-* has_one address as addressable
+* has_many reviews (review_id from reviews table)
+* has_one address as addressable (addressable_id from addressable table)
 
 ## `likes`
 column name     | data type | details
@@ -72,5 +71,15 @@ column name     | data type | details
 `user_id`         | integer   | not null, indexed, foreign key
 `review_id`      | integer   | not null, indexed, foreign key
 
-* belongs_to user
-* belongs_to review
+* belongs_to user (user_id)
+* belongs_to review (review_id)
+
+## `saves`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`dog_id `         | integer   | not null, indexed, foreign key 
+`user_id     `    | integer   | not null, indexed, foreign key
+
+* belongs_to dog (dog_id)
+* belongs_to user (user_id)
