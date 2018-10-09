@@ -1,6 +1,6 @@
 # MVP List
 
-Woof, a Yelp clone, is a web application that allows users to find and review businesses. 
+Woof, a Yelp clone, is a web application that allows users to find and review dogs. 
 
 ## 1. Hosting on Heroku (10/8/18) (1 day)
 
