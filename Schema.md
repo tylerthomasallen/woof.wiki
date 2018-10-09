@@ -2,9 +2,10 @@
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`name  `          | string    | not null, indexed
-`website`         | string    | not null, indexed, unique
-`more_dog_info`| jsonb    | not null
+`name  `          | string    | not null, indexed, unique true
+`hypoallergenic ` | boolean   | not null, default false
+`sheds      `     | boolean   | not null, default false
+`good_with_kids`  | boolean   | not null, default false
 
 * has_one address as addressable (addressable_id from addresses table)
 * has_one type (dog_id from types)
