@@ -39,7 +39,7 @@ column name     | data type | details
 `name `           | string    | not null, indexed, unique
 `category_id`     | integer   | not null, indexed, foreign key 
 
-* `category_id` references `categories`
+* `category_id` references `dog_types`
 * index on `category_id`
 * index on `name, unique: true`
 
