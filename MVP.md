@@ -28,7 +28,7 @@ Woof, a Yelp clone, is a web application that allows users to find and review do
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 5. Reviews & Ratings (10/16/18) (2 days)
+## 5. Reviews & Ratings (CRUD) (10/16/18) (2 days)
 
 * Logged in users can create, upload, edit or delete their reviews
 * Logged in users can mark reviews cool, useful or funny
