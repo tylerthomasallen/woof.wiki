@@ -2,7 +2,7 @@
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`name  `          | string    | not null, indexed, unique true
+`name  `          | string    | not null, indexed, unique
 `hypoallergenic ` | boolean   | not null, default false
 `sheds      `     | boolean   | not null, default false
 `good_with_kids`  | boolean   | not null, default false
