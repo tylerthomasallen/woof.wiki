@@ -7,7 +7,7 @@ column name     | data type | details
 `sheds      `     | boolean   | not null, default false
 `good_with_kids`  | boolean   | not null, default false
 
-* has_many types (dog_id from types)
+* has_many categories (dog_id from types)
 * has_many reviews (dog_id from reviews table)
 * has_many saves (dog_id from saves table)
 
