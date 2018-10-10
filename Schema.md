@@ -6,6 +6,7 @@ column name     | data type | details
 `hypoallergenic ` | boolean   | not null, default false
 `sheds      `     | boolean   | not null, default false
 `good_with_kids`  | boolean   | not null, default false
+`temperment`  | string  | not null
 `address_line_one  `  | string    | not null, indexed, unique
 `address_line_two  `  | string    | not null
 `zip_code`        | string    | not null
