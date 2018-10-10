@@ -19,7 +19,7 @@ column name     | data type | details
 * index on `lat`
 * index on `lng`
 
-## `categories`
+## `dog_types`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
