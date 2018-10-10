@@ -11,8 +11,8 @@ column name     | data type | details
 `zip_code`        | string    | not null
 `state`        | string    | not null
 `city`            | string    | not null
-`lat`            | string    | not null, indexed
-`lng`            | string    | not null, indexed
+`lat`            | float    | not null, indexed
+`lng`            | float    | not null, indexed
 
 * index on `name, unique: true`
 * index on `address_line_one, unique: true`
