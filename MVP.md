@@ -13,7 +13,7 @@ Woof, a Yelp clone, is a web application that allows users to find and review do
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 3. Business Page (10/12/18) (2 days)
+## 3. Dog Page (10/12/18) (2 days)
 
 * Users can browse business information, photos, and reviews
 * Logged in users can add photos, share or save 
