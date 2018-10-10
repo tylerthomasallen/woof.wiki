@@ -7,7 +7,8 @@
         name: "yellow lab",
         hypoallegenic: false,
         sheds: true,
-        goodWithKids: true
+        goodWithKids: true,
+        temperment: 'Playful'
         addressLineOne: "2713 Folsom St",
         addressLineTwo: '',
         zipCode: '94110'
