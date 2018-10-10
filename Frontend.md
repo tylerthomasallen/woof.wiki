@@ -16,7 +16,7 @@ The following routes, defined in App, will render components between NavBar and 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/dog/:dogId`
+* `/dogs/:dogId`
   * `HeaderContainer`
     * `HeaderIndex`
       * `HeaderDogInfo`
