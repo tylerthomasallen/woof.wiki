@@ -6,42 +6,42 @@ column name     | data type | details
 `hypoallergenic ` | boolean   | not null, default false
 `sheds      `     | boolean   | not null, default false
 `good_with_kids`  | boolean   | not null, default false
-
-* has_many categories (dog_id from types)
-* has_many reviews (dog_id from reviews table)
-* has_many saves (dog_id from saves table)
-
-## `addresses`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
 `address_line_one  `  | string    | not null, indexed, unique
-`address_line_two  `  | string    | not null, indexed, unique
-`zip_code`        | string    | not null, indexed
-`state`        | string    | not null, indexed
-`city`            | string    | not null, indexed
-`addressable_id`  | integer  | not null, indexed, foreign key
-`addressable_type` | string | not null, indexed
+`address_line_two  `  | string    | not null
+`zip_code`        | string    | not null
+`state`        | string    | not null
+`city`            | string    | not null
+`lat`            | string    | not null, indexed
+`lng`            | string    | not null, indexed
 
-* addressable_id belongs_to addressable, polymorhpic: true (dog table, user table)
-
-## `categorized_dogs`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`name `           | string    | not null, indexed, unique
-`dog_id`     | integer   | not null, indexed, foreign key
-`type_id`     | integer   | not null, indexed, foreign key
-
+* index on `name, unique: true`
+* index on `address_line_one, unique: true`
+* index on `lat`
+* index on `lng`
 
 ## `categories`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`name `           | string    | not null, indexed, unique
-`dog_id`     | integer   | not null, indexed, foreign key 
+`dog_id`     | integer   | not null, indexed, foreign key
+`type_id`     | integer   | not null, indexed, foreign key
 
-* dog_id belongs_to dog (dog table)
+* `dog_id` references `dogs`
+* `type_id` references `types`
+* index on `dog_id`
+* index on `type_id`
+
+
+## `types`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`name `           | string    | not null, indexed, unique
+`category_id`     | integer   | not null, indexed, foreign key 
+
+* `category_id` references `categories`
+* index on `category_id`
+* index on `name, unique: true`
 
 ## `reviews`
 column name     | data type | details
