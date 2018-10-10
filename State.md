@@ -8,18 +8,13 @@
         hypoallegenic: false,
         sheds: true,
         goodWithKids: true
-      }
-    },
-   
-    addresses: {
-      10: {
-        id: 10,
         addressLineOne: "2713 Folsom St",
         addressLineTwo: '',
         zipCode: '94110'
         city: 'San Francisco',
-        addressableId: 1,
-        addressableType: 'Dog'
+        lat: 31.239123989,
+        lng: 29.192389121
+     
       }
     },
 
@@ -27,13 +22,28 @@
       5: {
         id: 5,
         name: "sporting",
-        dogId: 1
+        categoryId: 1
       }
 
       6: {
         id: 5,
         name: "labrador",
+        categoryId: 3
+      }
+
+    },
+
+     dogTypes: {
+      12: {
+        id: 12,
         dogId: 1
+        typeId: 5
+      }
+
+      13: {
+        id: 13,
+        dogId: 1,
+        typeId: 6
       }
 
     },
@@ -56,17 +66,6 @@
       }
 
     },
-
-    likes: {
-      44: {
-        id: 44,
-        useful: false,
-        funny: false,
-        cool: true,
-        userId: 11,
-        reviewId: 21
-      }
-    }
     
     users: {
       11: {
@@ -76,22 +75,17 @@
         email: 'tyler@email.com'
       }
     }
-
-    saves: {
-      62: {
-        id: 62,
-        userId: 11,
-        dogId: 1
-      }
-    }
   },
+
   ui: {
     loading: true/false
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
     reviewForm: ["Review body cannot be blank"]
   },
+
   session: { currentUserId: 11 }
 }
 ```
