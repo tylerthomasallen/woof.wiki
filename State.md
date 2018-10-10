@@ -8,7 +8,7 @@
         hypoallegenic: false,
         sheds: true,
         goodWithKids: true,
-        temperment: 'Playful'
+        temperment: "Playful",
         addressLineOne: "2713 Folsom St",
         addressLineTwo: '',
         zipCode: '94110'
