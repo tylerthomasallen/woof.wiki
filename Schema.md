@@ -40,7 +40,7 @@ column name     | data type | details
 `dog_type_id`     | integer   | not null, indexed, foreign key 
 
 * `dog_type_id` references `dog_types`
-* index on `category_id`
+* index on `dog_type_id`
 * index on `name, unique: true`
 
 ## `reviews`
