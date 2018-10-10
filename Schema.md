@@ -52,9 +52,10 @@ column name     | data type | details
 `dog_id`     | integer   | not null, indexed, foreign key
 `user_id`         | integer   | not null, indexed, foreign key
 
-* dog_id belongs_to dog (dog table)
-* user_id belongs_to user (user table)
-* has_many likes (review_id from likes table)
+* `dog_id` references `dogs`
+* `user_id` references `users`
+* index on `dog_id`
+* index on `user_id`
 
 ## `users`
 column name     | data type | details
@@ -66,28 +67,5 @@ column name     | data type | details
 `password_digest` | string   | not null
 `session_token`   | string   | not null, indexed, unique true
 
-* has_many reviews (review_id from reviews table)
-* has_one address as addressable (addressable_id from addressable table)
-
-## `likes`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`useful `         | boolean   | not null, default false
-`funny      `     | boolean   | not null, default false
-`cool      `      | boolean   | not null, default false
-`user_id`         | integer   | not null, indexed, foreign key
-`review_id`      | integer   | not null, indexed, foreign key
-
-* user_id belongs_to user (users table)
-* review_id belongs_to review (reviews table)
-
-## `saves`
-column name     | data type | details
-----------------|-----------|-----------------------
-`id `             | integer   | not null, primary key
-`dog_id `         | integer   | not null, indexed, foreign key 
-`user_id     `    | integer   | not null, indexed, foreign key
-
-* dog_id belongs_to dog (dogs table)
-* user_id belongs_to user (users table)
+* index on `email, unique: true`
+* index on `session_token, unique: true`
