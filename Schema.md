@@ -7,8 +7,7 @@ column name     | data type | details
 `sheds      `     | boolean   | not null, default false
 `good_with_kids`  | boolean   | not null, default false
 
-* has_one address as addressable (addressable_id from addresses table)
-* has_one type (dog_id from types)
+* has_many types (dog_id from types)
 * has_many reviews (dog_id from reviews table)
 * has_many saves (dog_id from saves table)
 
@@ -26,8 +25,16 @@ column name     | data type | details
 
 * addressable_id belongs_to addressable, polymorhpic: true (dog table, user table)
 
+## `categorized_dogs`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id `             | integer   | not null, primary key
+`name `           | string    | not null, indexed, unique
+`dog_id`     | integer   | not null, indexed, foreign key
+`type_id`     | integer   | not null, indexed, foreign key
 
-## `types`
+
+## `categories`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
@@ -40,7 +47,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`rating `         | float     | not null, constraint [1-5]
+`rating `         | float     | not null
 `body   `         | text      | 
 `dog_id`     | integer   | not null, indexed, foreign key
 `user_id`         | integer   | not null, indexed, foreign key
