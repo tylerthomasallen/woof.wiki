@@ -17,10 +17,9 @@ The following routes, defined in App, will render components between NavBar and 
 * `/signup`
   * `SessionForm`
 * `/dog/:dogId`
-  * `HeaderContainer`
-    * `HeaderIndex`
-      * `HeaderDogInfo`
-      * `HeaderInteractiveBar`
+  * `DogIndexContainer`
+    * `DogIndex`
+      * `DogIndexItems`
   * `MapIndex`
   * `PhotosIndex`
   * `ReviewsContainer`
