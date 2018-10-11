@@ -48,7 +48,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`rating `         | float     | not null
+`rating `         | integer     | not null
 `body   `         | text      | 
 `dog_id`     | integer   | not null, indexed, foreign key
 `user_id`         | integer   | not null, indexed, foreign key
