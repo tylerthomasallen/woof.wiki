@@ -1,6 +1,6 @@
 ## Welcome to the Woof wiki! 
 
-[Woof Live](http://www.google.com])
+[Woof Live](https://w00f.herokuapp.com/#/)
 
 * [MVP List](MVP)
 * [Schema](schema)
